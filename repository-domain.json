@@ -17,10 +17,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SC-NC-CORE",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "4c51c79b6623ce86b16ed4ce365e4b8502c79cc003a8aa8547a097435cb1b269",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "7aa2aee9e8324f6f7e13241c3485ef6a848a1a8219eb128d80854be3ef00d172",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
