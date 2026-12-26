@@ -31,6 +31,7 @@ SC-NC Core is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROM
 </p>
 
 **What does not exist yet:**
+
 - any code moved from SC-NeuroCore;
 - a registered runtime record schema;
 - an installed data-model package, backend dispatcher or numeric-format checker.
@@ -57,12 +58,14 @@ SC-NC Core is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROM
 **Code planned to move here from SC-NeuroCore,** package by package, when SC-NeuroCore's split import gate allows it: `core`, `identity`, `math`, `utils`, `integrators` (the ode, stiff and symplectic solvers) and `_version` (the version module).
 
 **Explicit non-claims and operating boundaries:**
+
 - It contains no neuron model, simulator, compiler, trainer or hardware driver.
 - A numeric format describes a quantity; it does not certify accuracy for a model or a target.
 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -83,6 +86,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
@@ -116,6 +120,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
