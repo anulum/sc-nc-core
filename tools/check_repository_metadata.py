@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-core"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "3b4d2ae958bfae89a4cfc03000c32270774cce09a17bd56c91ea7dcc7a83c3dc"
+LOCK_SHA256 = "80e79d4dca2b08ff55382fe6df5b62d75fcee031786c9da3eb324f5efa5801ec"
 MAX_INPUT_BYTES = 1_048_576
 #: The six record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
